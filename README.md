@@ -1,47 +1,24 @@
-## Hey there 👋
+# Bernardo Dias
 
-<!--
-**bernardosdias/bernardosdias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer working with **Apache Airflow**, **geospatial data**, and **process automation for geospatial imagery**.
 
-Here are some ideas to get you started:
+## Current focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-Hey there! 👋  
-I'm Bernardo, an Electrical and Computer Engineer specialized in automation.
+- Orchestrating data workflows with Apache Airflow
+- Processing geospatial data and imagery
+- Automating repeatable data and image-processing processes
 
-I enjoy working on control systems, robotics, and intelligent systems, where theory meets real-world engineering.  
-My main interests revolve around automation, UAVs, embedded systems, machine learning applied to engineering problems and artificial Intelligence.
+## Selected projects
 
----
+- [Perception-and-Mapping](https://github.com/bernardosdias/Perception-and-Mapping) — point-cloud processing, UAV imagery, and SLAM projects.
+- [Control-And-Optimization](https://github.com/bernardosdias/Control-And-Optimization) — control engineering, stability analysis, and UAV control.
+- [Quadrupede-Robot](https://github.com/bernardosdias/Quadrupede-Robot) — an embedded robotics project built in C++.
 
-### 🛠 Tech Stack
+## Other interests
 
-- **Languages:** C / C++, Python, MATLAB, SQL  
-- **Engineering:** Control, Automation, Robotics, Embedded Systems  
-- **Tools:** Simulation, modeling, algorithm development, data analysis  
+Robotics, control systems, machine learning, and practical engineering software.
 
----
+## Contact
 
-### 📌 Featured Projects
-
-You’ll find projects related to:
-- UAV control and stability analysis  
-- Computational and control-oriented engineering problems  
-- Machine learning and data-driven approaches  
-- Embedded and robotic systems  
-
----
-
-### 📫 Get in touch
-
-- 💼 LinkedIn: www.linkedin.com/in/bernardo-dias-594949259
-- 📩 E-mail: bernardoroncondias@gmail.com
-
+- [LinkedIn](https://www.linkedin.com/in/bernardo-dias-594949259)
+- [Email](mailto:bernardoroncondias@gmail.com)
